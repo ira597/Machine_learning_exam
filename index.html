@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unsupervised Learning CAT</title>
+<style>
+  :root{--ink:#0f172a;--muted:#64748b;--line:#e2e8f0}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f1f5f9}
+  .hero{background:linear-gradient(135deg,#0f172a,#1e3a8a 60%,#2563eb);color:#fff;padding:64px 20px 110px;text-align:center}
+  .hero small{letter-spacing:.14em;text-transform:uppercase;color:#93c5fd;font-weight:600}
+  .hero h1{margin:10px 0 10px;font-size:clamp(1.8rem,4vw,2.6rem)}
+  .hero p{margin:0 auto;max-width:560px;color:#cbd5e1}
+  .grid{max-width:960px;margin:-70px auto 40px;padding:0 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .card{display:flex;flex-direction:column;background:#fff;border-radius:16px;padding:28px;text-decoration:none;color:inherit;
+        border:1px solid var(--line);box-shadow:0 10px 30px rgba(15,23,42,.08);transition:transform .2s,box-shadow .2s,border-color .2s}
+  .card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(37,99,235,.18);border-color:#93c5fd}
+  .num{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:1.2rem;margin-bottom:16px}
+  .q1 .num{background:linear-gradient(135deg,#2563eb,#7c3aed)}
+  .q2 .num{background:linear-gradient(135deg,#059669,#0891b2)}
+  .card h2{margin:0 0 6px;font-size:1.25rem}
+  .card p{margin:0 0 16px;color:var(--muted);font-size:.95rem}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
+  .tags span{background:#f1f5f9;border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:.78rem;color:#334155}
+  .go{margin-top:auto;font-weight:600;color:#2563eb}
+  .q2 .go{color:#059669}
+  .card:hover .go{text-decoration:underline}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding-bottom:30px}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <small>Dept of ICT &middot; Apply Machine Learning</small>
+    <h1>Unsupervised Learning CAT</h1>
+    <p>Choose a question to view the full notebook: code, results and charts.</p>
+  </div>
+
+  <div class="grid">
+    <a class="card q1" href="q1.html">
+      <div class="num">1</div>
+      <h2>Isoko Supermarket</h2>
+      <p>Customer segmentation using the <b>isoko_customers.csv</b> dataset (305 customers, 10 columns).</p>
+      <div class="tags"><span>Data cleaning</span><span>K-Means</span><span>Hierarchical</span><span>PCA</span></div>
+      <div class="go">View Question 1 &rarr;</div>
+    </a>
+
+    <a class="card q2" href="q2.html">
+      <div class="num">2</div>
+      <h2>Kigali TapGo Routes</h2>
+      <p>Own scenario: clustering bus routes from <b>kigali_tapgo_routes.csv</b> (210 routes, 6 features).</p>
+      <div class="tags"><span>Scaling</span><span>Elbow &amp; Silhouette</span><span>K-Means</span><span>PCA</span></div>
+      <div class="go">View Question 2 &rarr;</div>
+    </a>
+  </div>
+
+  <footer>Click a question to open its notebook.</footer>
+</body>
+</html>
